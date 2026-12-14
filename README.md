@@ -1,4 +1,4 @@
-# Paper G reproducibility materials
+# reproducibility materials
 
 Companion archive for *Joint multi-view learning, not per-property view selection or privileged mid-infrared supervision, improves multi-property handheld NIR soil models across scanners: an exploratory analysis*.
 
