@@ -1,0 +1,59 @@
+{
+  "note": "M15 is an unvalidated, untuned reduced P=20 Barlow Twins reimplementation (supplement only under G-D2). Unconfounded alignment probes use M09 vs M11_CORAL vs M12_RSD on the identical backbone.",
+  "runs": [
+    {
+      "cohort_id": "C1_KSSL_y",
+      "seed": 17,
+      "source_B_macro_r2_6": 0.4813465645972073,
+      "target_T_macro_r2_6": 0.37300731814724375
+    },
+    {
+      "cohort_id": "C1_KSSL_y",
+      "seed": 29,
+      "source_B_macro_r2_6": 0.4592240029666479,
+      "target_T_macro_r2_6": 0.29461326926936887
+    },
+    {
+      "cohort_id": "C1_KSSL_y",
+      "seed": 43,
+      "source_B_macro_r2_6": 0.48467153485911685,
+      "target_T_macro_r2_6": 0.34184149815004483
+    },
+    {
+      "cohort_id": "C2_KSSL_n",
+      "seed": 17,
+      "source_B_macro_r2_6": 0.6061878712570182,
+      "target_T_macro_r2_6": 0.3815440381476876
+    },
+    {
+      "cohort_id": "C2_KSSL_n",
+      "seed": 29,
+      "source_B_macro_r2_6": 0.5446301790244567,
+      "target_T_macro_r2_6": 0.32089032633410036
+    },
+    {
+      "cohort_id": "C2_KSSL_n",
+      "seed": 43,
+      "source_B_macro_r2_6": 0.5271643304531347,
+      "target_T_macro_r2_6": 0.3425283102651429
+    },
+    {
+      "cohort_id": "C3_Woodwell_n",
+      "seed": 17,
+      "source_B_macro_r2_6": 0.15878993921580709,
+      "target_T_macro_r2_6": 0.03367972878611175
+    },
+    {
+      "cohort_id": "C3_Woodwell_n",
+      "seed": 29,
+      "source_B_macro_r2_6": 0.1663366604223859,
+      "target_T_macro_r2_6": -0.015226870823211891
+    },
+    {
+      "cohort_id": "C3_Woodwell_n",
+      "seed": 43,
+      "source_B_macro_r2_6": 0.09784007402201278,
+      "target_T_macro_r2_6": -0.0023302381437102317
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "elapsed_sec": 8.393,
+  "figures_v2": {
+    "fig1_v2_views_and_closure.pdf": "d19c7d88c2b64a54af8fe7be6b1d9518180bd77f0840f9ae49223078a97dc580",
+    "fig1_v2_views_and_closure.png": "36c386c08881e2b993eed1c260ded58605c50d71568ebb92aaa064356147750f",
+    "fig2_v2_primary_6prop_cohorts.pdf": "5c19cb242f9d266596c16cda0e14dd6bff6bd1f4065308a7d00753fad5c1afff",
+    "fig2_v2_primary_6prop_cohorts.png": "dcec2455ca6dc12e4ef444cf00454b8955d0634bb770a82dde702dfbc87f9442"
+  },
+  "outputs": {
+    "c3_oc_tail_diagnostics.json": "08ba1a55560df40a6f3e2d7a5112eb91e14be1bda15ef855c399366ecea0d26f",
+    "m15_wohlers_bt_validation_diagnostic.json": "22827c04682dfa3ad016ae8957c2d720a169cb17aaa66b01ec2659107f24e548",
+    "nonus_pls_extrapolation_diagnostics.json": "73d24410d28002ff679852c78aebc168a52488257d54cb8b4e43d3cf8afe23a5",
+    "paper_f_overlap_disclosure.json": "145dd268609738500aa1887c26e6d1045b6342daceee25114b74ac5e320cc696",
+    "primary_6prop_3seed_summary_v2.csv": "3ac6b652930de3f670fe2196895e50d8d55f7cef971f47b1ab234ff0eb659d88",
+    "primary_6prop_composite_v2.csv": "4b60903d248c17cbce92e97881dae374492cc742b281e57257a9601db114ee47",
+    "primary_and_secondary_contrasts_v2.json": "b6d004356c4b7e18008e09cd2ae914a79548efbe690be354bc90796fd13b6480",
+    "supplement_oc_and_H6_v2.csv": "e8c6cc88bd8ef6efee6fd6e4278a4893f3c72ae59ea44633950164462b6e1bc0"
+  },
+  "script_sha256": "852e0186ca1f9e9df914ade13ef8a13428a685b7e80e014bb51e874731512e98",
+  "stage": "score_v2_postaudit_G_D2",
+  "verified_v1_pre_scoring_lock_sha256": "7c278dd6e80b8fff19811c6b069d0a2dfb24413e2d0cf4678fd0340edefdd8d9"
+}

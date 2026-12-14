@@ -1,0 +1,84 @@
+{
+  "interpretation": "Apparent large NonUS gaps vs raw PLS/EPO/di-PLS primarily reflect linear out-of-hull extrapolation failure under a high spectral leverage shift rather than intrinsic neural superiority.",
+  "median_12pc_mahalanobis_leverage_ratio_NonUS_vs_US_B": 12.468675546737494,
+  "seed17_prediction_range_diagnostics": [
+    {
+      "arm_id": "M01_PLS1_raw",
+      "out_of_bounds_clay_frac": 0.025,
+      "out_of_bounds_sand_frac": 0.075,
+      "pred_clay_min_max": [
+        -13.469947491534851,
+        69.67279103241408
+      ],
+      "pred_sand_min_max": [
+        -8.171159565620115,
+        129.42339513206488
+      ]
+    },
+    {
+      "arm_id": "M02_PLS2_raw",
+      "out_of_bounds_clay_frac": 0.0,
+      "out_of_bounds_sand_frac": 0.075,
+      "pred_clay_min_max": [
+        2.383934091379185,
+        44.65177350741121
+      ],
+      "pred_sand_min_max": [
+        -11.292777644143428,
+        117.4898801329391
+      ]
+    },
+    {
+      "arm_id": "M03_PLS1_bestview",
+      "out_of_bounds_clay_frac": 0.0,
+      "out_of_bounds_sand_frac": 0.0125,
+      "pred_clay_min_max": [
+        7.660181094304917,
+        57.98536518746294
+      ],
+      "pred_sand_min_max": [
+        -0.3536531908038611,
+        75.22994280804164
+      ]
+    },
+    {
+      "arm_id": "M06_NaiveMV_CNN",
+      "out_of_bounds_clay_frac": 0.0,
+      "out_of_bounds_sand_frac": 0.0,
+      "pred_clay_min_max": [
+        6.840592384338379,
+        53.86207962036133
+      ],
+      "pred_sand_min_max": [
+        9.650928497314451,
+        78.90670776367188
+      ]
+    },
+    {
+      "arm_id": "M09_RGMV_MIR_Phys_CNN",
+      "out_of_bounds_clay_frac": 0.0,
+      "out_of_bounds_sand_frac": 0.0125,
+      "pred_clay_min_max": [
+        8.331367492675781,
+        54.519527435302734
+      ],
+      "pred_sand_min_max": [
+        -7.261081695556641,
+        83.99251556396484
+      ]
+    },
+    {
+      "arm_id": "M12_RGMV_MIR_RSD_U20",
+      "out_of_bounds_clay_frac": 0.0,
+      "out_of_bounds_sand_frac": 0.0125,
+      "pred_clay_min_max": [
+        9.348736763000488,
+        52.21022033691406
+      ],
+      "pred_sand_min_max": [
+        -7.000865936279297,
+        77.94271850585938
+      ]
+    }
+  ]
+}

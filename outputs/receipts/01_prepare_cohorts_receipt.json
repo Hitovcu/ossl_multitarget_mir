@@ -1,0 +1,121 @@
+{
+  "manifest_path": "/Users/hungpham/2026/Repro/paper_G_ossl_multitarget_mir_2026-12-06/outputs/cohorts_v1/cohort_file_hashes.json",
+  "manifest_sha256": "d1845b389fb91b53c37bd49c9b69ccd297b51ad3ea99cad1ec6ad69f39764daf",
+  "cohorts": {
+    "C1_KSSL_y": {
+      "lab": "KSSL",
+      "accessory": "y",
+      "src_serial": "22030075",
+      "tgt_serial": "22030076",
+      "n_soils": 701,
+      "n_blocks": 496,
+      "n_mir_soils": 691,
+      "n_t_blocks": 99,
+      "n_p_blocks": 20,
+      "n_l_pool_blocks": 40,
+      "n_b_blocks": 337,
+      "texture_sum_min_wt_pct": 99.95018,
+      "texture_sum_max_wt_pct": 101.30753000000001,
+      "seeds": {
+        "17": {
+          "n_b_soils": 484,
+          "n_b_mir_soils": 475,
+          "n_p_soils": 27,
+          "n_l_soils": 57,
+          "n_t_soils": 133
+        },
+        "29": {
+          "n_b_soils": 471,
+          "n_b_mir_soils": 462,
+          "n_p_soils": 29,
+          "n_l_soils": 62,
+          "n_t_soils": 139
+        },
+        "43": {
+          "n_b_soils": 473,
+          "n_b_mir_soils": 466,
+          "n_p_soils": 25,
+          "n_l_soils": 61,
+          "n_t_soils": 142
+        }
+      },
+      "n_non_us_soils": 80
+    },
+    "C2_KSSL_n": {
+      "lab": "KSSL",
+      "accessory": "n",
+      "src_serial": "21020075",
+      "tgt_serial": "21020076",
+      "n_soils": 574,
+      "n_blocks": 347,
+      "n_mir_soils": 558,
+      "n_t_blocks": 69,
+      "n_p_blocks": 20,
+      "n_l_pool_blocks": 40,
+      "n_b_blocks": 218,
+      "texture_sum_min_wt_pct": 99.95007,
+      "texture_sum_max_wt_pct": 100.04966,
+      "seeds": {
+        "17": {
+          "n_b_soils": 351,
+          "n_b_mir_soils": 341,
+          "n_p_soils": 33,
+          "n_l_soils": 58,
+          "n_t_soils": 132
+        },
+        "29": {
+          "n_b_soils": 355,
+          "n_b_mir_soils": 344,
+          "n_p_soils": 37,
+          "n_l_soils": 66,
+          "n_t_soils": 116
+        },
+        "43": {
+          "n_b_soils": 363,
+          "n_b_mir_soils": 350,
+          "n_p_soils": 33,
+          "n_l_soils": 68,
+          "n_t_soils": 110
+        }
+      }
+    },
+    "C3_Woodwell_n": {
+      "lab": "Woodwell",
+      "accessory": "n",
+      "src_serial": "21020033",
+      "tgt_serial": "21020072",
+      "n_soils": 379,
+      "n_blocks": 348,
+      "n_mir_soils": 373,
+      "n_t_blocks": 70,
+      "n_p_blocks": 20,
+      "n_l_pool_blocks": 40,
+      "n_b_blocks": 218,
+      "texture_sum_min_wt_pct": 96.96392,
+      "texture_sum_max_wt_pct": 100.0487,
+      "seeds": {
+        "17": {
+          "n_b_soils": 238,
+          "n_b_mir_soils": 234,
+          "n_p_soils": 20,
+          "n_l_soils": 42,
+          "n_t_soils": 79
+        },
+        "29": {
+          "n_b_soils": 235,
+          "n_b_mir_soils": 232,
+          "n_p_soils": 23,
+          "n_l_soils": 46,
+          "n_t_soils": 75
+        },
+        "43": {
+          "n_b_soils": 237,
+          "n_b_mir_soils": 232,
+          "n_p_soils": 22,
+          "n_l_soils": 43,
+          "n_t_soils": 77
+        }
+      }
+    }
+  }
+}

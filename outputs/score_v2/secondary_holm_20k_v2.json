@@ -1,0 +1,1282 @@
+{
+  "family_size": 72,
+  "finding_resolved": "G-R09",
+  "min_possible_holm_p_72": 0.0036,
+  "min_possible_unadjusted_p": 5e-05,
+  "n_at_unadjusted_floor": 14,
+  "n_boot": 20000,
+  "n_holm_lt_001": 17,
+  "n_holm_lt_005": 19,
+  "observed_min_holm_p": 0.0036,
+  "observed_min_unadjusted_p": 5e-05,
+  "secondary_exploratory_contrasts_20k": [
+    {
+      "arm_A": "M08_RGMV_MIR_CNN",
+      "arm_B": "M07_RGMV_CNN",
+      "ci95": [
+        -0.05867,
+        0.020606
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S1_MIR_LUPI_M08_vs_M07",
+      "delta_macro_nrmse_6": -0.017373,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 17,
+      "unadjusted_p": 0.41325
+    },
+    {
+      "arm_A": "M09_RGMV_MIR_Phys_CNN",
+      "arm_B": "M08_RGMV_MIR_CNN",
+      "ci95": [
+        -0.053967,
+        0.034998
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S2_PhysClosure_M09_vs_M08",
+      "delta_macro_nrmse_6": -0.008993,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 3,
+      "n_props_harmed_gt_2pct_of_6": 3,
+      "seed": 17,
+      "unadjusted_p": 0.65865
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M03_PLS1_bestview",
+      "ci95": [
+        -0.135359,
+        0.001633
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S3_Shared4View_M06_vs_PLS1Best",
+      "delta_macro_nrmse_6": -0.066301,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 17,
+      "unadjusted_p": 0.05605
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M01_PLS1_raw",
+      "ci95": [
+        -0.113233,
+        0.009154
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S4_Shared4View_M06_vs_PLS1Raw",
+      "delta_macro_nrmse_6": -0.0516,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 17,
+      "unadjusted_p": 0.09775
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M11_RGMV_MIR_CORAL_U20",
+      "ci95": [
+        -0.010211,
+        0.013013
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S5_RSD_M12_vs_CORAL_M11",
+      "delta_macro_nrmse_6": 0.001332,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 3,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 17,
+      "unadjusted_p": 0.78545
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M09_RGMV_MIR_Phys_CNN",
+      "ci95": [
+        -0.060026,
+        -0.014157
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S6_RSD_M12_vs_NoAdapt_M09",
+      "delta_macro_nrmse_6": -0.037497,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.08085,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 17,
+      "unadjusted_p": 0.00165
+    },
+    {
+      "arm_A": "M08_RGMV_MIR_CNN",
+      "arm_B": "M07_RGMV_CNN",
+      "ci95": [
+        -0.037324,
+        0.031359
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S1_MIR_LUPI_M08_vs_M07",
+      "delta_macro_nrmse_6": -0.003803,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 3,
+      "n_props_harmed_gt_2pct_of_6": 3,
+      "seed": 29,
+      "unadjusted_p": 0.81265
+    },
+    {
+      "arm_A": "M09_RGMV_MIR_Phys_CNN",
+      "arm_B": "M08_RGMV_MIR_CNN",
+      "ci95": [
+        -0.054353,
+        -0.002228
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S2_PhysClosure_M09_vs_M08",
+      "delta_macro_nrmse_6": -0.027583,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 29,
+      "unadjusted_p": 0.03355
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M03_PLS1_bestview",
+      "ci95": [
+        -0.132877,
+        -0.004
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S3_Shared4View_M06_vs_PLS1Best",
+      "delta_macro_nrmse_6": -0.066327,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 6,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 29,
+      "unadjusted_p": 0.03685
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M01_PLS1_raw",
+      "ci95": [
+        -0.221629,
+        -0.075055
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S4_Shared4View_M06_vs_PLS1Raw",
+      "delta_macro_nrmse_6": -0.142874,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.0036,
+      "n_props_A_beats_B_of_6": 6,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 29,
+      "unadjusted_p": 5e-05
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M11_RGMV_MIR_CORAL_U20",
+      "ci95": [
+        -0.014253,
+        0.01501
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S5_RSD_M12_vs_CORAL_M11",
+      "delta_macro_nrmse_6": 8.2e-05,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 2,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 29,
+      "unadjusted_p": 0.99665
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M09_RGMV_MIR_Phys_CNN",
+      "ci95": [
+        -0.032739,
+        0.027712
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S6_RSD_M12_vs_NoAdapt_M09",
+      "delta_macro_nrmse_6": -0.002037,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 2,
+      "seed": 29,
+      "unadjusted_p": 0.89185
+    },
+    {
+      "arm_A": "M08_RGMV_MIR_CNN",
+      "arm_B": "M07_RGMV_CNN",
+      "ci95": [
+        -0.039369,
+        0.00657
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S1_MIR_LUPI_M08_vs_M07",
+      "delta_macro_nrmse_6": -0.016524,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 2,
+      "seed": 43,
+      "unadjusted_p": 0.15885
+    },
+    {
+      "arm_A": "M09_RGMV_MIR_Phys_CNN",
+      "arm_B": "M08_RGMV_MIR_CNN",
+      "ci95": [
+        -0.020549,
+        0.019082
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S2_PhysClosure_M09_vs_M08",
+      "delta_macro_nrmse_6": -0.001204,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 2,
+      "seed": 43,
+      "unadjusted_p": 0.90885
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M03_PLS1_bestview",
+      "ci95": [
+        -0.158715,
+        -0.044102
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S3_Shared4View_M06_vs_PLS1Best",
+      "delta_macro_nrmse_6": -0.10198,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.0546,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 43,
+      "unadjusted_p": 0.00105
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M01_PLS1_raw",
+      "ci95": [
+        -0.206821,
+        -0.06966
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S4_Shared4View_M06_vs_PLS1Raw",
+      "delta_macro_nrmse_6": -0.137197,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.0087,
+      "n_props_A_beats_B_of_6": 6,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 43,
+      "unadjusted_p": 0.00015
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M11_RGMV_MIR_CORAL_U20",
+      "ci95": [
+        -0.019663,
+        0.00304
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S5_RSD_M12_vs_CORAL_M11",
+      "delta_macro_nrmse_6": -0.008504,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 43,
+      "unadjusted_p": 0.15375
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M09_RGMV_MIR_Phys_CNN",
+      "ci95": [
+        -0.036293,
+        -0.007474
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S6_RSD_M12_vs_NoAdapt_M09",
+      "delta_macro_nrmse_6": -0.021823,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.17155,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 43,
+      "unadjusted_p": 0.00365
+    },
+    {
+      "arm_A": "M08_RGMV_MIR_CNN",
+      "arm_B": "M07_RGMV_CNN",
+      "ci95": [
+        0.004243,
+        0.055874
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S1_MIR_LUPI_M08_vs_M07",
+      "delta_macro_nrmse_6": 0.028497,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 0,
+      "n_props_harmed_gt_2pct_of_6": 4,
+      "seed": 17,
+      "unadjusted_p": 0.02355
+    },
+    {
+      "arm_A": "M09_RGMV_MIR_Phys_CNN",
+      "arm_B": "M08_RGMV_MIR_CNN",
+      "ci95": [
+        -0.031713,
+        0.039486
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S2_PhysClosure_M09_vs_M08",
+      "delta_macro_nrmse_6": 0.003877,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 2,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 17,
+      "unadjusted_p": 0.86495
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M03_PLS1_bestview",
+      "ci95": [
+        -0.246553,
+        -0.077711
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S3_Shared4View_M06_vs_PLS1Best",
+      "delta_macro_nrmse_6": -0.156045,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.0087,
+      "n_props_A_beats_B_of_6": 6,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 17,
+      "unadjusted_p": 0.00015
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M01_PLS1_raw",
+      "ci95": [
+        -0.251252,
+        -0.111948
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S4_Shared4View_M06_vs_PLS1Raw",
+      "delta_macro_nrmse_6": -0.175299,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.0036,
+      "n_props_A_beats_B_of_6": 6,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 17,
+      "unadjusted_p": 5e-05
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M11_RGMV_MIR_CORAL_U20",
+      "ci95": [
+        -0.015105,
+        0.007131
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S5_RSD_M12_vs_CORAL_M11",
+      "delta_macro_nrmse_6": -0.004164,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 17,
+      "unadjusted_p": 0.48385
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M09_RGMV_MIR_Phys_CNN",
+      "ci95": [
+        -0.016225,
+        0.019053
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S6_RSD_M12_vs_NoAdapt_M09",
+      "delta_macro_nrmse_6": 0.001686,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 3,
+      "n_props_harmed_gt_2pct_of_6": 2,
+      "seed": 17,
+      "unadjusted_p": 0.86335
+    },
+    {
+      "arm_A": "M08_RGMV_MIR_CNN",
+      "arm_B": "M07_RGMV_CNN",
+      "ci95": [
+        -0.022154,
+        0.031023
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S1_MIR_LUPI_M08_vs_M07",
+      "delta_macro_nrmse_6": 0.004317,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 2,
+      "n_props_harmed_gt_2pct_of_6": 3,
+      "seed": 29,
+      "unadjusted_p": 0.83135
+    },
+    {
+      "arm_A": "M09_RGMV_MIR_Phys_CNN",
+      "arm_B": "M08_RGMV_MIR_CNN",
+      "ci95": [
+        -0.051913,
+        0.00302
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S2_PhysClosure_M09_vs_M08",
+      "delta_macro_nrmse_6": -0.025338,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 2,
+      "seed": 29,
+      "unadjusted_p": 0.08355
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M03_PLS1_bestview",
+      "ci95": [
+        -0.266982,
+        -0.075644
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S3_Shared4View_M06_vs_PLS1Best",
+      "delta_macro_nrmse_6": -0.160568,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.0036,
+      "n_props_A_beats_B_of_6": 6,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 29,
+      "unadjusted_p": 5e-05
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M01_PLS1_raw",
+      "ci95": [
+        -0.187705,
+        -0.053181
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S4_Shared4View_M06_vs_PLS1Raw",
+      "delta_macro_nrmse_6": -0.117781,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.01375,
+      "n_props_A_beats_B_of_6": 6,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 29,
+      "unadjusted_p": 0.00025
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M11_RGMV_MIR_CORAL_U20",
+      "ci95": [
+        -0.019283,
+        0.013033
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S5_RSD_M12_vs_CORAL_M11",
+      "delta_macro_nrmse_6": -0.001906,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 2,
+      "seed": 29,
+      "unadjusted_p": 0.76445
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M09_RGMV_MIR_Phys_CNN",
+      "ci95": [
+        -0.042568,
+        0.014861
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S6_RSD_M12_vs_NoAdapt_M09",
+      "delta_macro_nrmse_6": -0.012472,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 29,
+      "unadjusted_p": 0.38265
+    },
+    {
+      "arm_A": "M08_RGMV_MIR_CNN",
+      "arm_B": "M07_RGMV_CNN",
+      "ci95": [
+        -0.034135,
+        0.002565
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S1_MIR_LUPI_M08_vs_M07",
+      "delta_macro_nrmse_6": -0.013231,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 43,
+      "unadjusted_p": 0.09495
+    },
+    {
+      "arm_A": "M09_RGMV_MIR_Phys_CNN",
+      "arm_B": "M08_RGMV_MIR_CNN",
+      "ci95": [
+        -0.032625,
+        0.029152
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S2_PhysClosure_M09_vs_M08",
+      "delta_macro_nrmse_6": -0.007062,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 43,
+      "unadjusted_p": 0.74725
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M03_PLS1_bestview",
+      "ci95": [
+        -0.233611,
+        -0.021344
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S3_Shared4View_M06_vs_PLS1Best",
+      "delta_macro_nrmse_6": -0.107455,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.6578,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 43,
+      "unadjusted_p": 0.01495
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M01_PLS1_raw",
+      "ci95": [
+        -0.206274,
+        -0.021925
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S4_Shared4View_M06_vs_PLS1Raw",
+      "delta_macro_nrmse_6": -0.098484,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.60975,
+      "n_props_A_beats_B_of_6": 6,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 43,
+      "unadjusted_p": 0.01355
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M11_RGMV_MIR_CORAL_U20",
+      "ci95": [
+        -0.027393,
+        -0.005068
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S5_RSD_M12_vs_CORAL_M11",
+      "delta_macro_nrmse_6": -0.012916,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.1176,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 43,
+      "unadjusted_p": 0.00245
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M09_RGMV_MIR_Phys_CNN",
+      "ci95": [
+        -0.085367,
+        -0.016527
+      ],
+      "cohort_id": "C2_KSSL_n",
+      "contrast_id": "S6_RSD_M12_vs_NoAdapt_M09",
+      "delta_macro_nrmse_6": -0.045549,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.07395,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 43,
+      "unadjusted_p": 0.00145
+    },
+    {
+      "arm_A": "M08_RGMV_MIR_CNN",
+      "arm_B": "M07_RGMV_CNN",
+      "ci95": [
+        -0.068984,
+        0.048114
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S1_MIR_LUPI_M08_vs_M07",
+      "delta_macro_nrmse_6": -0.034747,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 17,
+      "unadjusted_p": 0.46745
+    },
+    {
+      "arm_A": "M09_RGMV_MIR_Phys_CNN",
+      "arm_B": "M08_RGMV_MIR_CNN",
+      "ci95": [
+        -0.001824,
+        0.117632
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S2_PhysClosure_M09_vs_M08",
+      "delta_macro_nrmse_6": 0.051947,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 2,
+      "n_props_harmed_gt_2pct_of_6": 4,
+      "seed": 17,
+      "unadjusted_p": 0.05765
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M03_PLS1_bestview",
+      "ci95": [
+        -0.130882,
+        0.069958
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S3_Shared4View_M06_vs_PLS1Best",
+      "delta_macro_nrmse_6": -0.055421,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 17,
+      "unadjusted_p": 0.37335
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M01_PLS1_raw",
+      "ci95": [
+        -0.199959,
+        -0.000134
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S4_Shared4View_M06_vs_PLS1Raw",
+      "delta_macro_nrmse_6": -0.094317,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 17,
+      "unadjusted_p": 0.04965
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M11_RGMV_MIR_CORAL_U20",
+      "ci95": [
+        -0.017473,
+        0.018549
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S5_RSD_M12_vs_CORAL_M11",
+      "delta_macro_nrmse_6": -0.000817,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 1,
+      "n_props_harmed_gt_2pct_of_6": 2,
+      "seed": 17,
+      "unadjusted_p": 0.98415
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M09_RGMV_MIR_Phys_CNN",
+      "ci95": [
+        -0.125637,
+        0.056798
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S6_RSD_M12_vs_NoAdapt_M09",
+      "delta_macro_nrmse_6": -0.078566,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 17,
+      "unadjusted_p": 0.38055
+    },
+    {
+      "arm_A": "M08_RGMV_MIR_CNN",
+      "arm_B": "M07_RGMV_CNN",
+      "ci95": [
+        -0.047571,
+        0.056724
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S1_MIR_LUPI_M08_vs_M07",
+      "delta_macro_nrmse_6": 0.006663,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 2,
+      "n_props_harmed_gt_2pct_of_6": 2,
+      "seed": 29,
+      "unadjusted_p": 0.80545
+    },
+    {
+      "arm_A": "M09_RGMV_MIR_Phys_CNN",
+      "arm_B": "M08_RGMV_MIR_CNN",
+      "ci95": [
+        -0.071609,
+        0.081945
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S2_PhysClosure_M09_vs_M08",
+      "delta_macro_nrmse_6": 0.004268,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 3,
+      "n_props_harmed_gt_2pct_of_6": 3,
+      "seed": 29,
+      "unadjusted_p": 0.97425
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M03_PLS1_bestview",
+      "ci95": [
+        -0.196739,
+        0.234731
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S3_Shared4View_M06_vs_PLS1Best",
+      "delta_macro_nrmse_6": 0.039916,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 3,
+      "n_props_harmed_gt_2pct_of_6": 3,
+      "seed": 29,
+      "unadjusted_p": 0.75455
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M01_PLS1_raw",
+      "ci95": [
+        -0.116224,
+        0.312685
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S4_Shared4View_M06_vs_PLS1Raw",
+      "delta_macro_nrmse_6": 0.107051,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 3,
+      "n_props_harmed_gt_2pct_of_6": 3,
+      "seed": 29,
+      "unadjusted_p": 0.36785
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M11_RGMV_MIR_CORAL_U20",
+      "ci95": [
+        -0.016676,
+        0.05553
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S5_RSD_M12_vs_CORAL_M11",
+      "delta_macro_nrmse_6": 0.016645,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 2,
+      "n_props_harmed_gt_2pct_of_6": 3,
+      "seed": 29,
+      "unadjusted_p": 0.41165
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M09_RGMV_MIR_Phys_CNN",
+      "ci95": [
+        -0.162616,
+        -0.026023
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S6_RSD_M12_vs_NoAdapt_M09",
+      "delta_macro_nrmse_6": -0.093326,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.07395,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 29,
+      "unadjusted_p": 0.00145
+    },
+    {
+      "arm_A": "M08_RGMV_MIR_CNN",
+      "arm_B": "M07_RGMV_CNN",
+      "ci95": [
+        -0.043908,
+        0.076115
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S1_MIR_LUPI_M08_vs_M07",
+      "delta_macro_nrmse_6": 0.009534,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 2,
+      "n_props_harmed_gt_2pct_of_6": 3,
+      "seed": 43,
+      "unadjusted_p": 0.56395
+    },
+    {
+      "arm_A": "M09_RGMV_MIR_Phys_CNN",
+      "arm_B": "M08_RGMV_MIR_CNN",
+      "ci95": [
+        -0.129417,
+        -0.024241
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S2_PhysClosure_M09_vs_M08",
+      "delta_macro_nrmse_6": -0.04904,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.01375,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 43,
+      "unadjusted_p": 0.00025
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M03_PLS1_bestview",
+      "ci95": [
+        -0.780984,
+        -0.087451
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S3_Shared4View_M06_vs_PLS1Best",
+      "delta_macro_nrmse_6": -0.235553,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.0087,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 43,
+      "unadjusted_p": 0.00015
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M01_PLS1_raw",
+      "ci95": [
+        -0.433766,
+        -0.071181
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S4_Shared4View_M06_vs_PLS1Raw",
+      "delta_macro_nrmse_6": -0.177438,
+      "eval_split": "US_T",
+      "holm_p_global_72": 0.0036,
+      "n_props_A_beats_B_of_6": 5,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 43,
+      "unadjusted_p": 5e-05
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M11_RGMV_MIR_CORAL_U20",
+      "ci95": [
+        -0.017328,
+        0.047565
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S5_RSD_M12_vs_CORAL_M11",
+      "delta_macro_nrmse_6": -0.002282,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 2,
+      "seed": 43,
+      "unadjusted_p": 0.86645
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M09_RGMV_MIR_Phys_CNN",
+      "ci95": [
+        -0.040855,
+        0.046872
+      ],
+      "cohort_id": "C3_Woodwell_n",
+      "contrast_id": "S6_RSD_M12_vs_NoAdapt_M09",
+      "delta_macro_nrmse_6": -0.014586,
+      "eval_split": "US_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 3,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 43,
+      "unadjusted_p": 0.73615
+    },
+    {
+      "arm_A": "M08_RGMV_MIR_CNN",
+      "arm_B": "M07_RGMV_CNN",
+      "ci95": [
+        -0.01011,
+        0.112757
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S1_MIR_LUPI_M08_vs_M07",
+      "delta_macro_nrmse_6": 0.056117,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 2,
+      "n_props_harmed_gt_2pct_of_6": 4,
+      "seed": 17,
+      "unadjusted_p": 0.09535
+    },
+    {
+      "arm_A": "M09_RGMV_MIR_Phys_CNN",
+      "arm_B": "M08_RGMV_MIR_CNN",
+      "ci95": [
+        -0.154306,
+        -0.041449
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S2_PhysClosure_M09_vs_M08",
+      "delta_macro_nrmse_6": -0.09793,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 0.05035,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 2,
+      "seed": 17,
+      "unadjusted_p": 0.00095
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M03_PLS1_bestview",
+      "ci95": [
+        -0.345869,
+        -0.146934
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S3_Shared4View_M06_vs_PLS1Best",
+      "delta_macro_nrmse_6": -0.233937,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 0.0036,
+      "n_props_A_beats_B_of_6": 6,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 17,
+      "unadjusted_p": 5e-05
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M01_PLS1_raw",
+      "ci95": [
+        -0.864796,
+        -0.415862
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S4_Shared4View_M06_vs_PLS1Raw",
+      "delta_macro_nrmse_6": -0.607108,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 0.0036,
+      "n_props_A_beats_B_of_6": 6,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 17,
+      "unadjusted_p": 5e-05
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M11_RGMV_MIR_CORAL_U20",
+      "ci95": [
+        -0.069217,
+        -0.033597
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S5_RSD_M12_vs_CORAL_M11",
+      "delta_macro_nrmse_6": -0.048674,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 0.0036,
+      "n_props_A_beats_B_of_6": 6,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 17,
+      "unadjusted_p": 5e-05
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M09_RGMV_MIR_Phys_CNN",
+      "ci95": [
+        -0.210606,
+        -0.098832
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S6_RSD_M12_vs_NoAdapt_M09",
+      "delta_macro_nrmse_6": -0.147475,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 0.0036,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 17,
+      "unadjusted_p": 5e-05
+    },
+    {
+      "arm_A": "M08_RGMV_MIR_CNN",
+      "arm_B": "M07_RGMV_CNN",
+      "ci95": [
+        -0.090639,
+        -0.013367
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S1_MIR_LUPI_M08_vs_M07",
+      "delta_macro_nrmse_6": -0.052485,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 0.4715,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 2,
+      "seed": 29,
+      "unadjusted_p": 0.01025
+    },
+    {
+      "arm_A": "M09_RGMV_MIR_Phys_CNN",
+      "arm_B": "M08_RGMV_MIR_CNN",
+      "ci95": [
+        -0.068972,
+        0.043478
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S2_PhysClosure_M09_vs_M08",
+      "delta_macro_nrmse_6": -0.013394,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 3,
+      "n_props_harmed_gt_2pct_of_6": 3,
+      "seed": 29,
+      "unadjusted_p": 0.66205
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M03_PLS1_bestview",
+      "ci95": [
+        -0.539786,
+        -0.273488
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S3_Shared4View_M06_vs_PLS1Best",
+      "delta_macro_nrmse_6": -0.38621,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 0.0036,
+      "n_props_A_beats_B_of_6": 6,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 29,
+      "unadjusted_p": 5e-05
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M01_PLS1_raw",
+      "ci95": [
+        -1.046133,
+        -0.58793
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S4_Shared4View_M06_vs_PLS1Raw",
+      "delta_macro_nrmse_6": -0.763632,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 0.0036,
+      "n_props_A_beats_B_of_6": 6,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 29,
+      "unadjusted_p": 5e-05
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M11_RGMV_MIR_CORAL_U20",
+      "ci95": [
+        -0.02948,
+        0.006153
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S5_RSD_M12_vs_CORAL_M11",
+      "delta_macro_nrmse_6": -0.012054,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 29,
+      "unadjusted_p": 0.18555
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M09_RGMV_MIR_Phys_CNN",
+      "ci95": [
+        -0.01981,
+        0.042962
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S6_RSD_M12_vs_NoAdapt_M09",
+      "delta_macro_nrmse_6": 0.016044,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 3,
+      "n_props_harmed_gt_2pct_of_6": 3,
+      "seed": 29,
+      "unadjusted_p": 0.33005
+    },
+    {
+      "arm_A": "M08_RGMV_MIR_CNN",
+      "arm_B": "M07_RGMV_CNN",
+      "ci95": [
+        -0.064725,
+        0.00271
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S1_MIR_LUPI_M08_vs_M07",
+      "delta_macro_nrmse_6": -0.033716,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 3,
+      "n_props_harmed_gt_2pct_of_6": 2,
+      "seed": 43,
+      "unadjusted_p": 0.06785
+    },
+    {
+      "arm_A": "M09_RGMV_MIR_Phys_CNN",
+      "arm_B": "M08_RGMV_MIR_CNN",
+      "ci95": [
+        0.037661,
+        0.096939
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S2_PhysClosure_M09_vs_M08",
+      "delta_macro_nrmse_6": 0.065315,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 0.0036,
+      "n_props_A_beats_B_of_6": 2,
+      "n_props_harmed_gt_2pct_of_6": 4,
+      "seed": 43,
+      "unadjusted_p": 5e-05
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M03_PLS1_bestview",
+      "ci95": [
+        -0.348844,
+        -0.132871
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S3_Shared4View_M06_vs_PLS1Best",
+      "delta_macro_nrmse_6": -0.229392,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 0.0036,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 2,
+      "seed": 43,
+      "unadjusted_p": 5e-05
+    },
+    {
+      "arm_A": "M06_NaiveMV_CNN",
+      "arm_B": "M01_PLS1_raw",
+      "ci95": [
+        -0.773658,
+        -0.334369
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S4_Shared4View_M06_vs_PLS1Raw",
+      "delta_macro_nrmse_6": -0.507045,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 0.0036,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 2,
+      "seed": 43,
+      "unadjusted_p": 5e-05
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M11_RGMV_MIR_CORAL_U20",
+      "ci95": [
+        -0.030672,
+        -0.001905
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S5_RSD_M12_vs_CORAL_M11",
+      "delta_macro_nrmse_6": -0.015965,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 1.0,
+      "n_props_A_beats_B_of_6": 4,
+      "n_props_harmed_gt_2pct_of_6": 1,
+      "seed": 43,
+      "unadjusted_p": 0.02575
+    },
+    {
+      "arm_A": "M12_RGMV_MIR_RSD_U20",
+      "arm_B": "M09_RGMV_MIR_Phys_CNN",
+      "ci95": [
+        -0.096462,
+        -0.040435
+      ],
+      "cohort_id": "C1_KSSL_y",
+      "contrast_id": "S6_RSD_M12_vs_NoAdapt_M09",
+      "delta_macro_nrmse_6": -0.065898,
+      "eval_split": "NonUS_T",
+      "holm_p_global_72": 0.0036,
+      "n_props_A_beats_B_of_6": 6,
+      "n_props_harmed_gt_2pct_of_6": 0,
+      "seed": 43,
+      "unadjusted_p": 5e-05
+    }
+  ],
+  "summary_by_contrast": {
+    "S1_MIR_LUPI_M08_vs_M07": {
+      "max_holm_p": 1.0,
+      "min_holm_p": 0.4715,
+      "n_holm_lt_001": 0,
+      "n_holm_lt_005": 0,
+      "n_runs": 12
+    },
+    "S2_PhysClosure_M09_vs_M08": {
+      "max_holm_p": 1.0,
+      "min_holm_p": 0.0036,
+      "n_holm_lt_001": 1,
+      "n_holm_lt_005": 2,
+      "n_runs": 12
+    },
+    "S3_Shared4View_M06_vs_PLS1Best": {
+      "max_holm_p": 1.0,
+      "min_holm_p": 0.0036,
+      "n_holm_lt_001": 6,
+      "n_holm_lt_005": 6,
+      "n_runs": 12
+    },
+    "S4_Shared4View_M06_vs_PLS1Raw": {
+      "max_holm_p": 1.0,
+      "min_holm_p": 0.0036,
+      "n_holm_lt_001": 7,
+      "n_holm_lt_005": 8,
+      "n_runs": 12
+    },
+    "S5_RSD_M12_vs_CORAL_M11": {
+      "max_holm_p": 1.0,
+      "min_holm_p": 0.0036,
+      "n_holm_lt_001": 1,
+      "n_holm_lt_005": 1,
+      "n_runs": 12
+    },
+    "S6_RSD_M12_vs_NoAdapt_M09": {
+      "max_holm_p": 1.0,
+      "min_holm_p": 0.0036,
+      "n_holm_lt_001": 2,
+      "n_holm_lt_005": 2,
+      "n_runs": 12
+    }
+  }
+}

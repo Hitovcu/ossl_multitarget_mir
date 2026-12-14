@@ -1,0 +1,8 @@
+{
+  "m06_oc_rmsep_all": 3.6444070843984013,
+  "m06_oc_rmsep_le_20": 2.199416396628687,
+  "note": "Descriptive tail diagnostic only (OC moved to supplement under G-D2; matches Paper F D11 threshold).",
+  "seed17_n_T": 79,
+  "seed17_n_oc_gt_20_wt_pct": 1,
+  "sse_share_from_oc_gt_20": 0.6403925637924178
+}

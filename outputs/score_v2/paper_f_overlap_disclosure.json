@@ -1,0 +1,15 @@
+{
+  "companion_manuscript": "Paper F (Geoderma submission, single-target EOC linear paired-vs-label calibration transfer)",
+  "g_d2_resolution": "OC (=EOC) and H6 (M13-M18 P=20 / L=5,10,20) removed from Paper G primary claims and confined to supplement_oc_and_H6_v2.csv with explicit prior-exposure disclosure.",
+  "shared_scanner_pairs": [
+    "22030075->22030076",
+    "21020075->21020076",
+    "21020033->21020072"
+  ],
+  "shared_us_soils": {
+    "C1_KSSL_y": "701/701",
+    "C1_NonUS": "80/80",
+    "C2_KSSL_n": "574/574",
+    "C3_Woodwell_n": "379/379"
+  }
+}

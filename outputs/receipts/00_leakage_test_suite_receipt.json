@@ -1,0 +1,15 @@
+{
+  "code_sha256": {
+    "__init__.py": "776852bf020b0b8f5160e264ad79363a0f855451c6ac42111bbe6ec119737895",
+    "neural_and_mir.py": "c55c9e919ef6b638f5adf93fa82254e07bb9d065fdee076b2fb00f8001d72117",
+    "prepare_cohorts.py": "fab73dad14a03b4d70e4ccfe7b2b8e86efb899a0b171406179b98ce196cb7511",
+    "run_paper_g.py": "a30775c0d06ffd75dfb5f77c6a17cef7edf60bf7cdb2390d0adc5aeac9469569",
+    "score_paper_g.py": "b1dd0cbab31756aa002fc4280f0f64d3185bfd85f03bbc2e4310b5baad5981da",
+    "test_paper_g.py": "7c8ce45986d5eaa54090d4c51801668f3996dcd366612bddd795dfeef0ba3a1e",
+    "views_and_chemometrics.py": "6d29f8b16c2b58e9bb0aa88629499791b1bd90c76286c06ac3f65e7b26ecd464"
+  },
+  "elapsed_seconds": 80.397,
+  "status": "OK",
+  "test_suite": "paper_g/test_paper_g.py",
+  "tests_run": 6
+}

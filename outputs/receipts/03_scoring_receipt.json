@@ -1,0 +1,16 @@
+{
+  "scoring_receipt_sha256": "6edde6e561656c73eacd022b0c1de1a3be1cb3a97545425e2dc527a175fb9257",
+  "protocol_version": "paper_g_v1.0",
+  "verified_pre_scoring_lock_sha256": "7c278dd6e80b8fff19811c6b069d0a2dfb24413e2d0cf4678fd0340edefdd8d9",
+  "score_file_sha256": {
+    "property_metrics.csv": "743c18574afb52779c45297fcd49645382f4245dd05daa69bf0e730ed20bc544",
+    "composite_and_diagnostics.csv": "8b19be36d2736c2e4f11a9c9551d350dce69fc71a6e9fad843bb3c1ab9008b9d",
+    "predictions.csv.gz": "33040f03b245c778e732548a373eda13663b4aac17c442c4b52bde0363131fe7",
+    "bootstrap_contrasts.json": "ef09b8196e24229767c088540c95b95aef6467c981727830a3f37c478a5aa6a8",
+    "source_redundancy_and_mir_diagnostics.json": "43c4bca146d94c49e4b4ff5a12af806f21ba4b8fbf62b06dc9c1b88015749872"
+  },
+  "n_property_metric_rows": 2856,
+  "n_composite_rows": 408,
+  "n_prediction_rows": 27346,
+  "elapsed_seconds": 9.253
+}

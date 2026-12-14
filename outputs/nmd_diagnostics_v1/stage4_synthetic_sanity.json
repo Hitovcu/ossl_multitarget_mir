@@ -1,0 +1,26 @@
+{
+  "note": "Stage 4 synthetic sanity benchmark ONLY (never pooled with real OSSL observations).",
+  "planted_test_1_mir_lupi_recovery_and_no_harm": {
+    "informative_mir_improves_over_no_mir": false,
+    "informative_mir_macro_nrmse": 0.516688436327579,
+    "no_mir_macro_nrmse": 0.47635909384379677,
+    "noise_mir_degradation_within_5pct_tolerance": false,
+    "noise_mir_macro_nrmse": 0.5242538317160091
+  },
+  "planted_test_2_closure_constraint_reduction": {
+    "closure_error_reduced": true,
+    "with_closure_mae_wt_pct": 1.7500304579734802,
+    "without_closure_mae_wt_pct": 2.6648360967636107
+  },
+  "planted_test_3_aligned_but_wrong_bt_vs_paircal": {
+    "paircal_beats_bt": true,
+    "paircal_m16_macro_nrmse": 0.2754782489940279,
+    "wohlers_bt_domain_bal_acc": 1.0,
+    "wohlers_bt_macro_nrmse": 0.5599814539795186
+  },
+  "planted_test_4_scale_shift_rsd_vs_coral": {
+    "coral_macro_nrmse": 0.4148115478767705,
+    "rsd_beats_or_matches_coral_under_variance_shift": false,
+    "rsd_macro_nrmse": 0.5078442946299663
+  }
+}
